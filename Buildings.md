@@ -17,5 +17,26 @@ The capitol requires an explosive weapon to hit its green power core to be destr
 The Mine is a pyramid structure that generates raw goods for the island on which it was built. It works in sync with the Factory to maintain a supply of Goods which can be traded from island to island for money.
 
 # Factory
-### Cost: $128
+#### Cost: $128
 The factory consumes raw goods produced by Mines and turns them into goods that can be traded from island to island.
+
+# Laboratory
+#### Cost: $192
+The Laboratory serves to research new weapons and vehicles for your team.
+Research points are divided among team members, who can individually select a research topic in the game menu. It is highly recommended to agree among team members which topic should be researched first.
+
+## Research
+- Bomber
+- 1x56kg Bomb (for Fighter)
+- 1x56kg Missile (for Fighter)
+- 1x192kg Tallboy (for Bomber)
+- Droptank (for Fighter)
+- Attack
+- Missile Ship
+- 4x256kg Peacemakers
+
+# City
+All islands will have six spaces designated as "Cities." Four of these spaces are taken by an actual city, while the other two are taken by the hangars. Each space with a city consists of one large building with smaller buildings surrounding the outer areas of the space. Currently, the cities have no real purpose except for being there, although there has been some thought about taxpayers to produce funds for the islands owners.
+
+## Characteristics:
+Despite having no intended purpose, it is still a useful component to game play. As the space has no explosive core that levels the entire building, it acts as an effective shield against enemy bots. It is slowly chiseled away, thus protecting any useful building behind it (ie: Capitol, Mine, Factory, Laboratory).
