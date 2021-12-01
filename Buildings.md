@@ -39,6 +39,12 @@ Research points are divided among team members, who can individually select a re
 - Missile Ship
 - 4x256kg Peacemakers
 
+# Defence
+> Cost: $128
+
+Defences are the only building built purely for defending your base. It fires red balls, similar to those of a cannon, which explode after a certain period of time. It attacks any enemy within its range. It is very effective unless the target is at an extremely high altitude or moving at a very high speed.
+When the defence's bullets explode in mid-air, they are capable of deflecting falling bombs, thereby saving other buildings (only accidentally).
+
 # City
 All islands will have six spaces designated as "Cities." Four of these spaces are taken by an actual city, while the other two are taken by the hangars. Each space with a city consists of one large building with smaller buildings surrounding the outer areas of the space. Currently, the cities have no real purpose except for being there, although there has been some thought about taxpayers to produce funds for the islands owners.
 
