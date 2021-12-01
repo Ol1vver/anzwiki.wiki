@@ -1,0 +1,2 @@
+# Droptank
+Droptank is a fuel tank that you can attach to a fighter, it almost doubles the amount of fuel allowing you to fly much farther and still return and after-burn more, once your down to normal fuel levels you should press SPACE to drop the tank as it no longer has fuel in it and is dead weight. Droptanks must be researched by a Laboratory.
